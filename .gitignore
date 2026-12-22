@@ -1,0 +1,67 @@
+# ==============================
+# .NET build files
+# ==============================
+**/bin/
+**/obj/
+**/out/
+**/publish/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Build and diagnostic files
+*.log
+*.tmp
+*.cache
+
+# ==============================
+# React / Node
+# ==============================
+**/node_modules/
+**/dist/
+**/build/
+**/.vite/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Local configuration and secrets
+# ==============================
+**/appsettings.Development.json
+**/appsettings.Local.json
+secrets.json
+
+# ==============================
+# Uploaded videos and generated data
+# ==============================
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Python
+**/__pycache__/
+**/*.py[cod]
+**/.venv/
+**/venv/
+**/env/
+**/.pytest_cache/
+**/.mypy_cache/
+
+# ==============================
+# Operating system
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
